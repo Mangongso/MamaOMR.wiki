@@ -18,7 +18,9 @@ MamaOMR 은 기존에 발간된 문제집을 기반으로 OMR을 생성하여 PC
 * 등록된 학습 메니저가 테스트 참여자의 문제풀이 결과를 모니터링하여 참여자의 학습 성취도를 모니터링
 * REST 방식의 문제정보 및 정답확인을 할 수 있는 API 를 제공하여 앱등의 외수 서비스에서 활용 가능
 
-<a href="http://goo.gl/xBQRc0" target="_blank">요구사항 분석서 보기</a>
+## 설계문서
+<a href="https://goo.gl/xBQRc0" target="_blank">요구사항 분석서 보기</a>
+<a href="https://goo.gl/9dOUES" target="_blank">화면정의서 보기</a>
 
 ## 관련문서
 * 사용자 메뉴얼

@@ -25,11 +25,11 @@ MamaOMR 은 기존에 발간된 문제집을 기반으로 OMR을 생성하여 PC
 * Use Case Diagram
 * Sequence Diagram
 * Class Diagram
+* [System Architecture](System-Architecture)
+* [Web Application Architecture](Web-Application-Architecture)
 
 ## 관련문서
 * 사용자 메뉴얼
 * 개발가이드
-* [System Architecture](System-Architecture)
-* [Web Application Architecture](Web-Application-Architecture)
 * <a href="http://mamaomr.hanbnc.com/docs/api" target="_blank">Application API</a>
 * REST API

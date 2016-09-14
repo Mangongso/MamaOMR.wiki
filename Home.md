@@ -20,5 +20,5 @@ MamaOMR 은 기존에 발간된 문제집을 기반으로 OMR을 생성하여 PC
 * Use Case Diagram
 * Sequence Diagram
 * Class Diagram
-* [Application API](http://mamaomr.hanbnc.com/docs/api)
+* <a href="http://mamaomr.hanbnc.com/docs/api" target="_blank">Application API</a>
 * REST API

@@ -1,4 +1,9 @@
 ## MamaOMR 이란?
+
+<p align="center">
+<img src="https://github.com/Mangongso/MamaOMR/blob/ziman/Docs/Images/mamaomr.png?raw=true" align="center"/>
+</p>
+
 MamaOMR 은 기존에 발간된 문제집을 기반으로 OMR을 생성하여 PC, 모바일 기기, 인쇄된 OMR 용지로 문제집의 문제집을 풀고 OMR을 전송하여 문제의 유형분석 테그에 의한 취약점을 분석하고 같은 테스트에 참여한 참여자들간에 자신의 학습성적 위치를 확인 할 수 있는 교육용 웹 어플리케이션입니다.
 
 또한 오답노트를 제공하여 틀린문제를 반복적으로 풀이하여 학습 성취도를 높일수 있으며 학습 메니저시스템으로 테스트에 참여하는 참여자들의 성적을 관리 할 수도 있습니다.

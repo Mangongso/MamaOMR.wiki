@@ -15,6 +15,8 @@ MamaOMR 은 기존에 발간된 문제집을 기반으로 OMR을 생성하여 PC
 * REST 방식의 문제정보 및 정답확인을 할 수 있는 API 를 제공하여 앱등의 외수 서비스에서 활용 가능
 
 ## 관련문서
+* 사용자 메뉴얼
+* 개발가이드
 * System Architecture
 * Web Application Architecture
 * Use Case Diagram

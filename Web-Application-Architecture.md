@@ -113,3 +113,15 @@ Controller 은 Model 을 통해 Data 를 정제하여 View 로 전달 합니다.
             </controller>	
         </controller-mapping>
     </web-app>
+
+## 동작 프로세스
+1. 사용자의 Request
+2. http://www.mamaomr.com/sample.php 접속
+3. sample.php 의 $viewID 확인
+4. header.php 파일 Include 및 Connector 파일(_connector/yellow.501.php) Include
+5. $viewID 에 해당하는 Controller 파일을 ControllerMapping.xml 에서 확인
+6. SampleController.php 파일에서 Model 을 통해 Data 정제
+7. 정제된 data를 $arr_output 배열에 저장
+8. $arr_output 배열을 sample.php 에 전달
+9. sample.php View 파일에서 $arr_output 배열에 저장된 Data 를 출력
+10. 사용자에게 Response

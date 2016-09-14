@@ -1,1 +1,1 @@
-![](https://github.com/Mangongso/MamaOMR/blob/ziman/View/smart_omr/_images/workbook_cover-11.png?raw=true)
+![](https://github.com/Mangongso/MamaOMR/blob/ziman/Docs/Images/SystemArchitecture.png?raw=true)

@@ -1,1 +1,1 @@
-## Smart Education Application - MamaOMR
+Smart Education Application - MamaOMR

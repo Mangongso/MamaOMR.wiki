@@ -79,3 +79,37 @@ Connector 는 header.php 에 포함됩니다.
 
     </body>
     </html>
+
+## Controller
+Controller 은 Model 을 통해 Data 를 정제하여 View 로 전달 합니다. 이때 전달되는 Data 는 $arr_output 에 담아 View 로 전달 되며 구조는 아래와 같은 형태로 구성됩니다.
+
+    Controller
+    ├── _Config - 설정파일
+    │   ├──MamaOMR.conf.default.php - 설정파일 Sample
+    │   └──MamaOMR.conf.php - Sample 설정파일을 복사한 설정파일
+    ├── _Lib - 기본 라이브러리 파일
+    │   ├──Constant.php - 상수 정의 파일
+    │   ├──Constant.php - 상수 정의 파일
+    │   └──ControllerMapping.xml - viewID에 따라 Controller 과 View 를 연결하는 정보를 가지고 있는 XML파일
+    ├──Controller Group 1
+    │   ├──Controller1.php
+    │   ├──Controller2.php
+    │   └──ControllerN.php
+    ├──Controller Group 1
+    ├──Controller Group 1 
+    └──Controller Group N
+
+### ControllerMapping.xml
+
+    <?xml version="1.0"?>
+    <web-app> 
+        <controller-mapping>
+            <controller viewID="GET_OMR">
+                <controller-name>CONTROLLER FILE(Controller파일 ex:SOMR/OMR/getOMR.php)</controller-name>
+                <presentation-name>VIEW FILE(View파일[OPTIONAL] ex:/smart_omr/Test/test_list.php)</presentation-name>
+                <parameter>PARAMETER(Controller에서 사용하는 변수 ex:omr_id=1|omr_name=test omr</parameter>
+                <js>JAVASCRIPT FILE(웹페이지에서만 사용하는 Javasactip파일. ex:/smart_omr/_js/omr.js)</js>
+                <css>CSS FILE(웹페이지에서만 사용하는 CSS 파일. ex:/smart_omr/_css/get_omr.css)</css>				
+            </controller>	
+        </controller-mapping>
+    </web-app>

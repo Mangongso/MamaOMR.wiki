@@ -22,12 +22,12 @@ MamaOMR 은 기존에 발간된 문제집을 기반으로 OMR을 생성하여 PC
 ## 분석 및 설계문서
 * <a href="https://goo.gl/xBQRc0" target="_blank">요구사항 분석서 보기</a>
 * <a href="https://goo.gl/9dOUES" target="_blank">화면정의서 보기</a>
+* [System Architecture](System-Architecture)
+* [Web Application Architecture](Web-Application-Architecture)
 * ERD
 * Use Case Diagram
 * Sequence Diagram
 * Class Diagram
-* [System Architecture](System-Architecture)
-* [Web Application Architecture](Web-Application-Architecture)
 
 ## 관련문서
 * 사용자 메뉴얼

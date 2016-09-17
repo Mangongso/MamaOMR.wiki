@@ -119,7 +119,7 @@ API Key는 Controller/_Config/MamaOMR.conf.php 파일에서 다음과 같이 설
 값을 입력하지 않은 문제는 입력 값을 0으로 처리
 
 ### Result
-    <omr>
+    <omr_result>
         <book_info>
             <isbn_code>ISBN코드</isbn_code>
             <title>문제집 명</title>
@@ -145,4 +145,4 @@ API Key는 Controller/_Config/MamaOMR.conf.php 파일에서 다음과 같이 설
                 </item0>
             </test_info>
         </book_info>
-    </omr>
+    </omr_result>

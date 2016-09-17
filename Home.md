@@ -29,6 +29,10 @@ MamaOMR 은 기존에 발간된 문제집을 기반으로 OMR을 생성하여 PC
 * Sequence Diagram
 * Class Diagram
 
+## 테스트 문서
+* [웹접근성 및 표준코딩 테스트 결과서](https://docs.google.com/spreadsheets/d/1tOyRe4xm3EYxLCktkxlwGlK-zBbk0hzO8ohoO4vh0OE/edit#gid=651159913)
+* [통합테스트 결과서](https://docs.google.com/spreadsheets/d/1tOyRe4xm3EYxLCktkxlwGlK-zBbk0hzO8ohoO4vh0OE/edit#gid=292313985)
+
 ## 관련문서
 * 사용자 메뉴얼
 * 개발가이드

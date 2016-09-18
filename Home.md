@@ -25,7 +25,7 @@ MamaOMR 은 기존에 발간된 문제집을 기반으로 OMR을 생성하여 PC
 * <a href="https://goo.gl/9dOUES" target="_blank">화면정의서 보기</a>
 * [System Architecture](System-Architecture)
 * [Web Application Architecture](Web-Application-Architecture)
-* ERD
+* [ERD](ERD)
 * [Use Case diagram](Use-Case-didagram)
 * Class Diagram
 * Sequence Diagram

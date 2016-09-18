@@ -105,7 +105,7 @@ API Key는 Controller/_Config/MamaOMR.conf.php 파일에서 다음과 같이 설
 </tr>
 <tr>
 <td>test_seq</td>
-<td>xml 또는 json</td>
+<td>2234</td>
 <td>테스트 고유 값 - 문제집 정보 확인 API 참조</td>
 </tr>
 <tr>

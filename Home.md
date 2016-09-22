@@ -1,5 +1,5 @@
 ## MamaOMR 이란?
-
+Korean | [English](Home_en)
 <p align="center">
 <img src="https://github.com/Mangongso/MamaOMR/blob/ziman/Docs/Images/mamaomr.png?raw=true" align="center"/>
 </p>
@@ -47,4 +47,3 @@ MamaOMR은 학부모들과 학생들이 자기주도적으로 홈스쿨링을 �
 * 개발가이드
 * <a href="http://mamaomr.hanbnc.com/docs/api" target="_blank">Application API</a>
 * [REST API](Rest-API)
-***

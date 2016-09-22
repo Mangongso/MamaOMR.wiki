@@ -43,7 +43,7 @@ MamaOMR은 학부모들과 학생들이 자기주도적으로 홈스쿨링을 �
 * [통합테스트 결과서](https://docs.google.com/spreadsheets/d/1tOyRe4xm3EYxLCktkxlwGlK-zBbk0hzO8ohoO4vh0OE/edit#gid=292313985)
 
 ## 관련문서
-* [사용자 메뉴얼](User Manual)
-* [개발가이드](Development Document)
+* [사용자 메뉴얼](User-Manual)
+* [개발가이드](Development-Document)
 * <a href="http://mamaomr.hanbnc.com/docs/api" target="_blank">Application API</a>
 * [REST API](Rest-API)

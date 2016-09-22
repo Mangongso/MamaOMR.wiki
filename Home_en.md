@@ -1,5 +1,5 @@
-## MamaOMR 이란?
 [Korean](Home) | **English**
+## MamaOMR 이란?
 <p align="center">
 <img src="https://github.com/Mangongso/MamaOMR/blob/ziman/Docs/Images/mamaomr.png?raw=true" align="center"/>
 </p>

@@ -21,6 +21,7 @@ MamaOMR 은 Model,View,Controller 로 명확하게 구분되어 구성되어 있
 로고 및 디자인 관련 사항을 수정하고자 할 경우 View 디렉터리에 존재하는 파일을 수정하여 변경 가능합니다.
 
 View 디렉터리는 아래와 같이 구성되어 있습니다.
+
     View
     ├── MamaOMR Document Root - MamaOMR 설치 디렉터리
     │   ├──_common - Include 파일, Header, Footer 등의 공통파일
@@ -45,7 +46,7 @@ View 디렉터리는 아래와 같이 구성되어 있습니다.
 이미지 파일들은 `MamaOMR Document Root > _images`  디렉터리에 위치합니다.
 MamaOMR 설치 후 브라우저에서 개발자도구를 통해 해당 이미지의 위치를 손쉽에 확인 하실 수 있습니다.
 
-[크롬 개발자 도구 가이드 바로가지](https://developer.chrome.com/devtools)
+[크롬 개발자 도구 가이드 바로가기](https://developer.chrome.com/devtools)
 
 로고 이미지는 `/smart_omr/_images/mama-omr-h-logo.png' 에 위치 합니다.
 
@@ -53,9 +54,10 @@ MamaOMR 설치 후 브라우저에서 개발자도구를 통해 해당 이미지
 
 로고 이미지 파일명을 다르게 만들고 서버에 업로드한 경우 로고 이미지를 노출 하는 IMG 테그를 변경하여 로고이미지를 바꿀수도 있습니다.
 
-파일명이 다른 경우 로고이미지를 변경하는 방법은 로고이미지출력하는 파일( [GNB.php](https://github.com/Mangongso/MamaOMR/blob/ziman/View/smart_omr/_common/include/GNB.php#L11) )에서 IMG 테그의 src 속성을 업로드한 이미지의 URL 로 변경합니다.
+파일명이 다른 경우 로고이미지를 변경하는 방법은 로고이미지출 파일( [GNB.php](https://github.com/Mangongso/MamaOMR/blob/ziman/View/smart_omr/_common/include/GNB.php#L11) )에서 IMG 테그의 src 속성을 업로드한 이미지의 URL 로 변경합니다.
 
 ### 메뉴 변경
+MamaOMR 설치 후 
 ### 서비스 소개 페이지 변경
 ### 페이지에 Data 추가하기
 ### 기능 추가하기

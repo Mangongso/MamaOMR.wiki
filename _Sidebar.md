@@ -1,5 +1,5 @@
 * [첫 페이지](home)
 * [사용자 메뉴얼](사용자-메뉴얼)
-* [개발 가이드](Development-Document)
+* [개발 가이드](개발가이드)
 * <a href="http://mamaomr.hanbnc.com/docs/api" target="_blank">Application API</a>
 * [Rest API](Rest-API)

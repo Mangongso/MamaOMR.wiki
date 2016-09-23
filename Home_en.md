@@ -27,10 +27,10 @@ You can get the following main advantages with using MamaOMR, the learning analy
 * Parental monitoring feature of learning performance
 * Provisioning REST API for 3rd-party applications
 
-## Platform design document
-* <a href="https://goo.gl/xBQRc0" target="_blank">요구사항 분석서 보기</a>
-* [메뉴 구조 및 화면 명세서](https://goo.gl/OzZ4uj)
-* <a href="https://goo.gl/9dOUES" target="_blank">화면정의서 보기</a>
+## Platform Design Document
+* <a href="https://goo.gl/xBQRc0" target="_blank">Requirement Analysis</a>
+* [Menu Structure and Wireframe](https://goo.gl/OzZ4uj)
+* <a href="https://goo.gl/9dOUES" target="_blank">Storyboard</a>
 * [System Architecture](System-Architecture)
 * [Web Application Architecture](Web-Application-Architecture)
 * [ERD](ERD)
@@ -38,12 +38,12 @@ You can get the following main advantages with using MamaOMR, the learning analy
 * [Class Diagram](Class-Diagram)
 * [Sequence Diagram](Sequence-Diagram)
 
-## 테스트 문서
-* [웹접근성 및 표준코딩 테스트 결과서](https://docs.google.com/spreadsheets/d/1tOyRe4xm3EYxLCktkxlwGlK-zBbk0hzO8ohoO4vh0OE/edit#gid=651159913)
-* [통합테스트 결과서](https://docs.google.com/spreadsheets/d/1tOyRe4xm3EYxLCktkxlwGlK-zBbk0hzO8ohoO4vh0OE/edit#gid=292313985)
+## Test Document
+* [Test Results of Web Accessibility and Standard Coding](https://docs.google.com/spreadsheets/d/1tOyRe4xm3EYxLCktkxlwGlK-zBbk0hzO8ohoO4vh0OE/edit#gid=651159913)
+* [Integrated Test Results](https://docs.google.com/spreadsheets/d/1tOyRe4xm3EYxLCktkxlwGlK-zBbk0hzO8ohoO4vh0OE/edit#gid=292313985)
 
-## 관련문서
-* [사용자 메뉴얼](User-Manual)
-* [개발가이드](Development-Document)
+## Other Document
+* [User's manual](User-Manual)
+* [Development Guide](Development-Document)
 * <a href="http://mamaomr.hanbnc.com/docs/api" target="_blank">Application API</a>
 * [REST API](Rest-API)

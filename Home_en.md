@@ -15,7 +15,7 @@ You can get the following main advantages with using MamaOMR, the learning analy
  
 <b>Second</b>, smartchart will make you easily locate your status of learning performance by comparing yours to other students'. If you don't take the nationwide mock test, you hardly have a chance to compare learning performance with your peer group.  MamaOMR visualizes performance comparison of all the students who already answered the same questionnaire book.
  
-<b>Third</b>, you can overcome your weakness very effectively through smart wrong answer notes and recommended questions by MamaOMR item bank.  Your wrong answer notes are automatically stored and classified on the basis of analysis tags. And you can access the notes with any digital device at any time. MamaOMR intelligently analyzes and classifies the wrong answers of all the students and recommend you optimized questions which you are most likely to answer wrong in the future.
+<b>Third</b>, you can overcome your weakness very effectively through smart wrong answer notes and recommended questions by MamaOMR's wrong answer item bank.  Your wrong answer notes are automatically stored and classified on the basis of analysis tags. And you can access the notes with any digital device at any time. MamaOMR intelligently analyzes and classifies the wrong answers of all the students and recommend you optimized questions which you are most likely to answer wrong in the future.
 
 ## MamaOMR's main functions
 * Questionnaire book management by ISBN code

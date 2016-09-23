@@ -57,7 +57,98 @@ MamaOMR 설치 후 브라우저에서 개발자도구를 통해 해당 이미지
 파일명이 다른 경우 로고이미지를 변경하는 방법은 로고이미지출 파일( [GNB.php](https://github.com/Mangongso/MamaOMR/blob/ziman/View/smart_omr/_common/include/GNB.php#L11) )에서 IMG 테그의 src 속성을 업로드한 이미지의 URL 로 변경합니다.
 
 ### 메뉴 변경
-MamaOMR 설치 후 
+MamaOMR 설치 후 [GNB.php](https://github.com/Mangongso/MamaOMR/blob/ziman/View/smart_omr/_common/include/GNB.php#L38) 파일을 열어 `<!-- GNB MENU LIST START -->` 아래 부분을 수정 합니다.
+
 ### 서비스 소개 페이지 변경
-### 페이지에 Data 추가하기
+서비스 소개페이지의 경우 특별한 기능 없이 누구에게나 공개되는 페이지로 HTML 마크업 수정만으로 페이지의 디자인 및 내용 변경이 가능합니다.
+서비스 소개 페이지의 URL 에 해당되는 `/MamaOMR Document Root/introduce/index.php` 파일을 수정하여 서비스 소개 패이지를 변경 할 수 있습니다.
+
+### 문제집 상세 페이지에 출판사 정보 추가하기
+MamaOMR 의 Web Application Architecture는 View -> Controller -> Model -> Controller -> View 의 형태로 Data 를 요청하고 받습니다.
+따라서 문제집 상세 페이지에 출판사 정보를 넣기 위해서는 문제집 상세페이지(View)가 어떤 Controller 를 사용하는지 파악해야 합니다.
+Controller 를 확인 하기위해서는 해당 웹페이지도 이동하여 소스보기를 합니다.
+소스의 상단 `<head></head>'사이에 `<meta name="viewID" content="SOMR_EXERCISE_BOOK_DETAIL"/>'에서 viewID를 확인 합니다.
+viewID 확인 후  View 와 Controller 열결정보를 가지고 있는 ControllerMapping.xml 파일을 열고 `SOMR_EXERCISE_BOOK_DETAIL` 를 찾습니다.
+
+		<controller viewID="SOMR_EXERCISE_BOOK_DETAIL">
+			<controller-name>SOMR/ExerciseBook/SomrExerciseBookDetail.php</controller-name>
+			<presentation-name></presentation-name>
+			<parameter></parameter>
+			<js>
+				<s1>/smart_omr/_js/registration.js</s1>
+				<s2>/smart_omr/ext_lib/valums-ajax-upload/ajaxupload.js</s2>			
+			</js>
+			
+			<css></css>				
+		</controller>
+
+위와 같은 구조의 View 와 Controller 의 연결 정보가 확인되며 viewID `SOMR_EXERCISE_BOOK_DETAIL`에 해당하는 Controller 파일은 `SOMR/ExerciseBook/SomrExerciseBookDetail.php` 임이 확인 됩니다.
+
+CONTROLLER_DICTORY/SOMR/ExerciseBook/SomrExerciseBookDetail.php 파일을 열어 하단에 
+
+    echo "<pre>";
+    print_r($arr_output);
+    echo "</pre>";
+    exit;
+과 같이 출력 값을 확인 합니다.
+
+MamaOMR 은 Controller 에서 $arr_output Array 모든 값을 담아 View 로 전달하기 때문에 위의 코드를 이용하면 View 에서 사용될 모든 값을 확인 하실 수 있습니다.
+
+다시 브라우저로 돌아가 문제집 상세페이지를 새로고침 하면 array 정보가 표시됩니다.
+
+arr_output 값중 문제집 정보에 해당되는 값을 살펴보면
+
+        [book_info] => Array
+        (
+            [0] => Array
+                (
+                    [seq] => 33
+                    [isbn_code] => 9788979149999
+                    [writer_seq] => 38314443
+                    [sub_writer_seq] => 38314442
+                    [title] => MySQL Troubleshooting
+                    [pub_name] => 한빛미디어
+                    [pub_year] => 
+                    [cover_url] => http://t1.daumcdn.net/book/KOR9788979149999?moddttm=20160728060426
+                    [category_seq] => 39
+                    [create_date] => 2016-08-05 19:52:23
+                    [modify_date] => 
+                    [delete_flg] => 0
+                    [pub_date] => 20130220
+                    [author] => 스베타 스머노바
+                    [writer_info] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+위와 같은 값이 확인 되며 $arr_output[book_info][0][pub_name] 값이 출판사명임을 확인 할 수 있습니다.
+확인된 출판사 정보는 문제집 정보 상세보기 웹페이지 파일에서 인클루드 되고 있는 [sub_content_common_header.php](https://github.com/Mangongso/MamaOMR/blob/ziman/View/smart_omr/_common/elements/sub_content_common_header.php#L21)파일에서 다음과 같이 추가 가능 합니다.
+
+	<ul>
+		<li><h3><?=$arrBookInfo['title']?></h3></li>
+		<li><span><i class="fa fa-ticket" aria-hidden="true"></i> 테스트 수</span> <?=count($arr_output['book_test_list'])?></li>
+		<li><span><i class="fa fa-bars" aria-hidden="true"></i> 문항 수</span> <?=$arr_output['book_total_question_cnt']?> <small>문항</small></li>
+		<li><span><i class="fa fa-users" aria-hidden="true"></i> 참가자 수</span> <?=$arr_output['book_join_count']?><small>명</small></li>
+		<li><span><i class="fa fa-line-chart" aria-hidden="true"></i> 평균점수</span> <?=$arr_output['book_score_avarage']?><small>점</small></li>
+		<li><span><i class="fa fa-history" aria-hidden="true"></i> 생성일</span> <?=substr($arrBookInfo['create_date'],0,10)?></li>
+	</ul>
+
+상기 HTML에 아래와 같이 출판사 내용을 추가합니다.
+
+	<ul>
+		<li><h3><?=$arrBookInfo['title']?></h3></li>
+		<li><span><i class="fa fa-ticket" aria-hidden="true"></i> 테스트 수</span> <?=count($arr_output['book_test_list'])?></li>
+		<li><span><i class="fa fa-bars" aria-hidden="true"></i> 문항 수</span> <?=$arr_output['book_total_question_cnt']?> <small>문항</small></li>
+		<li><span><i class="fa fa-users" aria-hidden="true"></i> 참가자 수</span> <?=$arr_output['book_join_count']?><small>명</small></li>
+		<li><span><i class="fa fa-line-chart" aria-hidden="true"></i> 평균점수</span> <?=$arr_output['book_score_avarage']?><small>점</small></li>
+		<li><span><i class="fa fa-history" aria-hidden="true"></i> 생성일</span> <?=substr($arrBookInfo['create_date'],0,10)?></li>
+                <!-- 출판사 정보 추가 -->
+		<li><span><i class="fa fa-history" aria-hidden="true"></i> 출판사</span> <?=$arr_output['book_info'][0]['pub_name']?></li>
+	</ul>
+
+브라우를 새로고침 하시면 출판사 정보가 추가 된 것을 확인 할 수 있습니다.
+
 ### 기능 추가하기

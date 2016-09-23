@@ -263,7 +263,7 @@ View 파일을 저장하고 서버에 반영 후 브라우저를 통해 /smartr_
         <li>평균 점수 : <?=$arrBooks['avarage_score'];?></li>
         <li>커버이미지: <img src="<?=$arrBooks['book_cover_img'];?>"/></li>
     </ul>
-    <br/><br/>
+    <hr/>
     <? } ?>
     <? include("../_common/include/bottom.php"); ?>
 
@@ -275,10 +275,6 @@ View 파일을 저장하고 서버에 반영 후 브라우저를 통해 /smartr_
 * 평균 점수 : 85
 * 커버이미지: [이미지표시]
 
-* 문제집 명 : 다시쓰인 한국사 2
-* ISBN Code: 13456789
-* 참여자 수 : 50
-* 평균 점수 : 85
-* 커버이미지: [이미지표시]
+일반적으로 Controller 과 View 의 작업을 동시에 진행하고 마지막에 $arr_output 데이터를 View 파일에 출력하는 형태로 작업이 이루어 집니다.
 
 

@@ -70,6 +70,22 @@ Ubuntu 계열의 경우 apt-get install tesseract로 설치 가능하며 centos(
 [Tesseract Compilation guide](https://github.com/tesseract-ocr/tesseract/wiki/Compiling)
 
 보다 상세한 가이드는 [Tesseract wiki](https://github.com/tesseract-ocr/tesseract/wiki) 에서 확인 하실 수 있습니다.
+
+#### Tesseract OCR for php 라이브러리 다운로드
+Tesseract PHP Library 는 Tesseract 를 PHP 를 통해 구동 하도록 해주는 PHP Library 입니다.
+[Tesseract for PHP GitHub](https://github.com/thiagoalessio/tesseract-ocr-for-php) 에서 다운받습니다.
+다운받은 소스는 MamaOMR 설치 후 ExternalApps 디렉터리에 업로드 하여 사용합니다.
+
+#### Tesseract OCR for php 라이브러리 다운로드
+Tesseract PHP Library 는 Tesseract 를 PHP 를 통해 구동 하도록 해주는 PHP Library 입니다.
+[Tesseract for PHP GitHub](https://github.com/thiagoalessio/tesseract-ocr-for-php) 에서 다운받습니다.
+다운받은 소스는 MamaOMR 설치 후 ExternalApps/yesseract-ocr-for-php 디렉터리에 업로드 하여 사용합니다.
+
+* open OMR 다운로드 
+openOMR 은 PHP OMR 스케너 라이브러리 입니다.
+[OpenOMR GitHub](https://github.com/henricavalcante/openomr)에서 다운받습니다.
+다운받은 소스는 MamaOMR 설치 후 ExternalApps/openomr 디렉터리에 업로드 하여 사용합니다.
+
 ### MamaOMR 설치
 https://github.com/Mangongso/MamaOMR 에서 Tag(Beta) 버전을 다운로드 받습니다.
 다운로드한 zip 파일을 서버에 업로드 하고 압축을 해제 합니다.
@@ -77,6 +93,7 @@ https://github.com/Mangongso/MamaOMR 에서 Tag(Beta) 버전을 다운로드 받
 
 http://www.YOUR_DOMAIN.com/smart_omr/install 디렉터리에 접속합니다.
 안내문구에 따라 설치를 진행 합니다.
+
 
 ### OMR 등록 하기
 ### 테스트 참여하기

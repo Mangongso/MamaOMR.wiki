@@ -263,22 +263,22 @@ View 파일을 저장하고 서버에 반영 후 브라우저를 통해 /smartr_
         <li>평균 점수 : <?=$arrBooks['avarage_score'];?></li>
         <li>커버이미지: <img src="<?=$arrBooks['book_cover_img'];?>"/></li>
     </ul>
-    ----------------------------
+    <br/><br/>
     <? } ?>
     <? include("../_common/include/bottom.php"); ?>
 
-View 파일을 저장하고 서버에 반영 후 브라우저를 통해 /smartr_omr/exercise_book/book_list_sample.php 에 접급하면 아래와 같이 표시 됩니다.
+View 파일을 저장하고 서버에 반영 후 브라우저를 통해 /smartr_omr/exercise_book/book_list_sample.php 에 접급하면 아래와 같은 형식으로 문제집 정보가 출력되는 것을 확인 할 수 있습니다.
 
 * 문제집 명 : 다시쓰인 한국사 2
 * ISBN Code: 13456789
 * 참여자 수 : 50
 * 평균 점수 : 85
 * 커버이미지: [이미지표시]
-------------------------------
+
 * 문제집 명 : 다시쓰인 한국사 2
 * ISBN Code: 13456789
 * 참여자 수 : 50
 * 평균 점수 : 85
 * 커버이미지: [이미지표시]
------------------------------
+
 

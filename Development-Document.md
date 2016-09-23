@@ -55,11 +55,11 @@ MamaOMR 설치 후 브라우저에서 개발자도구를 통해 해당 이미지
 
 로고 이미지 파일명을 다르게 만들고 서버에 업로드한 경우 로고 이미지를 노출 하는 IMG 테그를 변경하여 로고이미지를 바꿀수도 있습니다.
 
-파일명이 다른 경우 로고이미지를 변경하는 방법은 로고이미지출 파일( [GNB.php](https://github.com/Mangongso/MamaOMR/blob/ziman/View/smart_omr/_common/include/GNB.php#L11) )에서 IMG 테그의 src 속성을 업로드한 이미지의 URL 로 변경합니다.
+파일명이 다른 경우 로고이미지를 변경하는 방법은 로고이미지출 파일( [GNB.php](https://github.com/Mangongso/MamaOMR/blob/master/View/smart_omr/_common/include/GNB.php#L11) )에서 IMG 테그의 src 속성을 업로드한 이미지의 URL 로 변경합니다.
 수정되 내용을 서버에 반영 후 브라우를 새로고침 하시면 로고가 변경 된 것을 확인 할 수 있습니다.
 
 ### 메뉴 변경
-MamaOMR 설치 후 [GNB.php](https://github.com/Mangongso/MamaOMR/blob/ziman/View/smart_omr/_common/include/GNB.php#L38) 파일을 열어 `<!-- GNB MENU LIST START -->` 아래 부분을 수정 합니다.
+MamaOMR 설치 후 [GNB.php](https://github.com/Mangongso/MamaOMR/blob/master/View/smart_omr/_common/include/GNB.php#L38) 파일을 열어 `<!-- GNB MENU LIST START -->` 아래 부분을 수정 합니다.
 
 수정되 내용을 서버에 반영 후 브라우를 새로고침 하시면 로고가 변경 된 것을 확인 할 수 있습니다.
 
@@ -79,7 +79,7 @@ Controller 를 확인 하기위해서는 해당 웹페이지도 이동하여 소
         ...
     </head>
 
-viewID 확인 후  View 와 Controller 연결 정보를 가지고 있는 ControllerMapping.xml 파일을 열고 `SOMR_EXERCISE_BOOK_DETAIL` 를 찾습니다.
+viewID 확인 후  View 와 Controller 연결 정보를 가지고 있는 [ControllerMapping.xml](https://github.com/Mangongso/MamaOMR/blob/master/Controller/_Lib/ControllerMapping.xml) 파일을 열고 `SOMR_EXERCISE_BOOK_DETAIL` 를 찾습니다.
 
 		<controller viewID="SOMR_EXERCISE_BOOK_DETAIL">
 			<controller-name>SOMR/ExerciseBook/SomrExerciseBookDetail.php</controller-name>
@@ -162,4 +162,123 @@ arr_output 값중 문제집 정보에 해당되는 값을 살펴보면
 
 Controller 파일에서 arr_output 정보 출력 영역을 제거하고 브라우를 새로고침 하시면 출판사 정보가 추가 된 것을 확인 할 수 있습니다.
 
-### 기능 추가하기
+### 문제집 목록 기능 추가하기
+MamaOMR에 문제집 목록 페이지를 기반으로 문제집 목록을 가져오는 방법을 설명 합니다.
+
+먼저 사용할 viewID 를 정합니다. viewID 는 EXERCISE_BOOK_LIST_SAMPLE 이라고 정하고 [ControllerMapping.xml](https://github.com/Mangongso/MamaOMR/blob/master/Controller/_Lib/ControllerMapping.xml) 파일을 열어 아래와 같이 Controller 와 View 의 연결 정보를 생성 합니다.
+
+		<controller viewID="EXERCISE_BOOK_LIST_SAMPLE ">
+			<controller-name>Sample/ExerciseVookListSample.php</controller-name>
+			<presentation-name>/smartr_omr/exercise_book/book_list_sample.php</presentation-name>
+			<parameter></parameter>
+			<js></js>			
+			<css></css>				
+		</controller>
+
+Controller 디렉터리에 `Sample/ExerciseVookListSample.php` 파일을 만들고 아래와 같이 코딩 합니다.
+
+    <?
+    /* include package */
+    require_once("Model/Core/DBmanager/DBmanager.php");
+    require_once('Model/ManGong/Book.php');
+    
+    /* set variable */ 
+    $intPage = $_POST['page']?$_POST['page']:1;
+
+    /* create object */
+    $resMangongDB = new DB_manager('MAIN_SERVER');
+    $objBook = new Book($resMangongDB);
+
+    /*main process*/
+    $arrPaging = array('page'=>$intPage ,'result_number'=>8,'block_number'=>10,'param'=>null);
+    $arrBooks = $objBook->getBook($arrSearch,array(),$arrPaging);
+
+    /* make output */
+    $arr_output['book_list'] = $arrBooks;
+    ?>
+
+`Sample/ExerciseVookListSample.php` 에 사용된 Class 들의 설명은 [Application API](http://mamaomr.hanbnc.com/docs/api/) 에서 확이 가능 합니다.
+
+Controller 코딩이 완료되면 View디렉터리에 문제집 목록 HTML 페이지를 생성합니다.
+`/smartr_omr/exercise_book/book_list_sample.php'
+생성한 파일에 아래와 같이 마크업 합니다.
+
+    <? viewID='BOOK_LIST_SAMPLE'; ?>
+    <? include("../_common/include/header.php"); ?>
+    <? 
+    print "<pre>";
+    print_r($arr_output);
+    print "</pre>";
+    ?>
+    <? include("../_common/include/bottom.php"); ?>
+
+View 파일을 저장하고 서버에 반영 후 브라우저를 통해 /smartr_omr/exercise_book/book_list_sample.php 에 접급하면 Controller 에서 만들어진 $arr_output['book_list'] 의 내용이 아래와 같이 확인 됩니다.
+
+    [book_list] => Array
+        (
+            [0] => Array
+                (
+                    [seq] => 37
+                    [isbn_code] => 8931431309
+                    [writer_seq] => 38314443
+                    [sub_writer_seq] => 38314453
+                    [title] => 그림으로 설명하는 UML 사전
+                    [pub_name] => 영진닷컴
+                    [pub_year] => 
+                    [cover_url] => http://t1.daumcdn.net/book/KOR9788931431308?moddttm=20150529083918
+                    [category_seq] => 33
+                    [create_date] => 2016-09-12 19:22:33
+                    [modify_date] => 
+                    [delete_flg] => 0
+                    [pub_date] => 20050430
+                    [author] => TECHNOLOGIC ART
+                    [question_count] => 10
+                    [total_record] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [seq] => 
+                                    [total_user_score] => 0
+                                    [total_score] => 0
+                                    [user_count] => 0
+                                )
+
+                        )
+
+                    [avarage_score] => 0
+                    [book_cover_img] => http://t1.daumcdn.net/book/KOR9788931431308?moddttm=20150529083918
+                )
+                ....
+      )
+
+위 내용을 기반으로 View 파일을 아래와 같이 수정합니다.
+
+    <? viewID='BOOK_LIST_SAMPLE'; ?>
+    <? include("../_common/include/header.php"); ?>
+    <? foreach($arr_output['book_list'] as $intKey=>$arrBooks){ ?>
+    <ul>
+        <li>문제집 명 : <?=$arrBooks['title'];?></li>
+        <li>ISBN Code: <?=$arrBooks['isbn_code'];?></li>
+        <li>참여자 수 : <?=$arrBooks['total_record'][0]['user_count'];?></li>
+        <li>평균 점수 : <?=$arrBooks['avarage_score'];?></li>
+        <li>커버이미지: <img src="<?=$arrBooks['book_cover_img'];?>"/></li>
+    </ul>
+    ----------------------------
+    <? } ?>
+    <? include("../_common/include/bottom.php"); ?>
+
+View 파일을 저장하고 서버에 반영 후 브라우저를 통해 /smartr_omr/exercise_book/book_list_sample.php 에 접급하면 아래와 같이 표시 됩니다.
+
+* 문제집 명 : 다시쓰인 한국사 2
+* ISBN Code: 13456789
+* 참여자 수 : 50
+* 평균 점수 : 85
+* 커버이미지: [이미지표시]
+------------------------------
+* 문제집 명 : 다시쓰인 한국사 2
+* ISBN Code: 13456789
+* 참여자 수 : 50
+* 평균 점수 : 85
+* 커버이미지: [이미지표시]
+-----------------------------
+

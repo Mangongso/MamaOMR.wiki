@@ -56,9 +56,12 @@ MamaOMR 설치 후 브라우저에서 개발자도구를 통해 해당 이미지
 로고 이미지 파일명을 다르게 만들고 서버에 업로드한 경우 로고 이미지를 노출 하는 IMG 테그를 변경하여 로고이미지를 바꿀수도 있습니다.
 
 파일명이 다른 경우 로고이미지를 변경하는 방법은 로고이미지출 파일( [GNB.php](https://github.com/Mangongso/MamaOMR/blob/ziman/View/smart_omr/_common/include/GNB.php#L11) )에서 IMG 테그의 src 속성을 업로드한 이미지의 URL 로 변경합니다.
+수정되 내용을 서버에 반영 후 브라우를 새로고침 하시면 로고가 변경 된 것을 확인 할 수 있습니다.
 
 ### 메뉴 변경
 MamaOMR 설치 후 [GNB.php](https://github.com/Mangongso/MamaOMR/blob/ziman/View/smart_omr/_common/include/GNB.php#L38) 파일을 열어 `<!-- GNB MENU LIST START -->` 아래 부분을 수정 합니다.
+
+수정되 내용을 서버에 반영 후 브라우를 새로고침 하시면 로고가 변경 된 것을 확인 할 수 있습니다.
 
 ### 서비스 소개 페이지 변경
 서비스 소개페이지의 경우 특별한 기능 없이 누구에게나 공개되는 페이지로 HTML 마크업 수정만으로 페이지의 디자인 및 내용 변경이 가능합니다.

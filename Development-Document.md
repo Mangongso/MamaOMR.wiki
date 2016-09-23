@@ -67,8 +67,15 @@ MamaOMR 설치 후 [GNB.php](https://github.com/Mangongso/MamaOMR/blob/ziman/Vie
 MamaOMR 의 Web Application Architecture는 View -> Controller -> Model -> Controller -> View 의 형태로 Data 를 요청하고 받습니다.
 따라서 문제집 상세 페이지에 출판사 정보를 넣기 위해서는 문제집 상세페이지(View)가 어떤 Controller 를 사용하는지 파악해야 합니다.
 Controller 를 확인 하기위해서는 해당 웹페이지도 이동하여 소스보기를 합니다.
-소스의 상단 `<head></head>'사이에 `<meta name="viewID" content="SOMR_EXERCISE_BOOK_DETAIL"/>'에서 viewID를 확인 합니다.
-viewID 확인 후  View 와 Controller 열결정보를 가지고 있는 ControllerMapping.xml 파일을 열고 `SOMR_EXERCISE_BOOK_DETAIL` 를 찾습니다.
+소스의 상단 에서 viewID를 확인 합니다.
+
+    <head>
+        ...
+        <meta name="viewID" content="SOMR_EXERCISE_BOOK_DETAIL">
+        ...
+    </head>
+
+viewID 확인 후  View 와 Controller 연결 정보를 가지고 있는 ControllerMapping.xml 파일을 열고 `SOMR_EXERCISE_BOOK_DETAIL` 를 찾습니다.
 
 		<controller viewID="SOMR_EXERCISE_BOOK_DETAIL">
 			<controller-name>SOMR/ExerciseBook/SomrExerciseBookDetail.php</controller-name>
@@ -149,6 +156,6 @@ arr_output 값중 문제집 정보에 해당되는 값을 살펴보면
 		<li><span><i class="fa fa-history" aria-hidden="true"></i> 출판사</span> <?=$arr_output['book_info'][0]['pub_name']?></li>
 	</ul>
 
-브라우를 새로고침 하시면 출판사 정보가 추가 된 것을 확인 할 수 있습니다.
+Controller 파일에서 arr_output 정보 출력 영역을 제거하고 브라우를 새로고침 하시면 출판사 정보가 추가 된 것을 확인 할 수 있습니다.
 
 ### 기능 추가하기

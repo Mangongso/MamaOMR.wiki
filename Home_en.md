@@ -13,19 +13,19 @@ You can get the following main advantages with using MamaOMR, the learning analy
 ## MamaOMR's three main advantages
 <b> First</b>, MamaOMR will analyze your weak points and advise you for better learning achievement. You will be provided analysis report of weak points. You don't need to grade the questionnaire book by hand and you also don't need to spend your precious time making wrong answer notes.
  
-<b>Second</b>, smartchart will make you easily locate your status of learning performance by comparing yours to other students'. If you don't take the nationwide mock test, you hardly have a chance to compare learning performance with your peer group.  MamaOMR visually shows performance comparison chart of all the students who already answered the same questionnaire book.
+<b>Second</b>, smartchart will make you easily locate your status of learning performance by comparing yours to other students'. If you don't take the nationwide mock test, you hardly have a chance to compare learning performance with your peer group.  MamaOMR visualizes performance comparison of all the students who already answered the same questionnaire book.
  
 <b>Third</b>, you can overcome your weakness very effectively through smart wrong answer notes and recommended questions by MamaOMR item bank.  Your wrong answer notes are automatically stored and classified on the basis of analysis tags. And you can access the notes with any digital device at any time. MamaOMR intelligently analyzes and classifies the wrong answers of all the students and recommend you optimized questions which you are most likely to answer wrong in the future.
 
 ## MamaOMR's main functions
-* ISBN 코드를 활용한 문제집 등록과 관리
-* 문제의 정답, 유형 태그, 풀이 결과를 OMR 기반으로 손쉽게 데이터화
-* 스마트 OMR 을 이용한 PC,모바일기기에서의 실시간 자동채점과 취약점 분석
-* 프린트한 OMR에 필기도구로 마킹 후 스마트폰 카메라로 사진을 찍으면 자동으로 채점 및 분석  
-* 오답문제의 자동분류 및 오답노트 자동생성
-* 사진으로 찍은 오답 문제를 OCR로 텍스트 추출하여 오답노트에 자동 반영
-* 학부모를 학습 매니저로 등록한 후, 스마트폰을 통한 학생의 학습과정과 결과 모니터링
-* REST 방식의 문제 정보 및 정답확인을 할 수 있는 API 를 제공하여 3-party 앱이나 웹서비스에서 활용 가능
+* Questionnaire book management by ISBN code
+* Smart OMR which makes you easily digitalize answering results, analysis tags, right answers
+* Real-time grading and weakness analysis report
+* Auto scanning of captured OMR sheet with smartphones  
+* Auto classification of wrong answer questions and auto creation of wrong answer notes
+* Auto text extraction from mobile captured questions by OCR
+* Parental monitoring feature of learning performance
+* Provisioning REST API for 3rd-party applications
 
 ## Platform design document
 * <a href="https://goo.gl/xBQRc0" target="_blank">요구사항 분석서 보기</a>

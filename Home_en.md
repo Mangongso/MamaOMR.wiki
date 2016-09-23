@@ -4,7 +4,8 @@
 <img src="https://github.com/Mangongso/MamaOMR/blob/ziman/Docs/Images/mamaomr.png?raw=true" align="center"/>
 </p>
 MamaOMR is a smart-learning applicaition for parants and students to homeschool in a self-directed way.
-Users can easily make online and printable OMR sheets for any type of questionnaire books in the market.  And they are readily able to convert their answering results into digitalized data.  
+Users can easily make online and printable OMR sheets for any type of questionnaire books in the market. And they are readily able to convert their answering results into digitalized data.  
+
 MamaOMR identifies students' understanding and weak points statistically through recoding, comparing and analyzing their answering results. And it can also easily make them locate their objective status among all the students who already answered the same questionnaire books. 
 
 You can get the following main advantages with using MamaOMR, the learning analytics platform.   

@@ -2,8 +2,10 @@ MamaOMR 을 설치하기 위해서는 리눅스 기반의 웹서버와 DB서버(
 
 ## Step 1 소스 다운로드 및 서버에 업로드 
 https://github.com/Mangongso/MamaOMR 에 접속하여 Branch를 클릭하여 Tag를 선택하고 원하는 버전을 선택합니다.
-git clone을 생성 하거나 `git clone https://github.com/Mangongso/MamaOMR.gi`
-zip파일을 다운로드 받아 압축을 풉니다. `wget https://github.com/Mangongso/MamaOMR/archive/master.zip`
+git clone을 생성 하거나 
+`git clone https://github.com/Mangongso/MamaOMR.gi`
+zip파일을 다운로드 받아 압축을 풉니다. 
+`wget https://github.com/Mangongso/MamaOMR/archive/master.zip;unzip mamaomr.zip`
 
 서버의 계정 디렉터리에 다래와 같은 구조의 디렉터리가 생성 되어야 합니다.
 

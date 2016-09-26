@@ -28,7 +28,7 @@ zip파일을 다운로드 받아 압축을 풉니다. `wget https://github.com/M
 ![](https://github.com/Mangongso/Docs/blob/gh-pages/images/install1.png)
 
 소스 생성이 완료 되면 브라우저를 열어 웹서버에 접속 합니다.
-웹서버에 접속하면 인스폴페이지가 표시됩니다.
+웹서버에 접속하면 인스톨페이지가 표시됩니다.
 우선 인스톨전에 설정파일 및 외부프로그램 등을 체크합니다.
 
 인스톨 체크는 모두 3부분으로 구분됩니다.

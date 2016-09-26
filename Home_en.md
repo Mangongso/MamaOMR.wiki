@@ -27,6 +27,11 @@ You can get the following main advantages with using MamaOMR, the learning analy
 * Parental monitoring feature of learning performance
 * Provisioning REST API for 3rd-party applications
 
+## Install Dependency
+* **Platform** : Linux, PHP5.4+(with GD v2.1.1+,xmllib v2.9.3+), MySQL5+
+* **API** : Naver(Kakao,Facebook) Auth API Key,Daum Book Search API Key
+* **External Library(Apps)**: [OpenOMR](https://github.com/henricavalcante/openomr), [tesseract-ocr-for-php](https://github.com/Mangongso/tesseract-ocr-for-php), [Tesseract](https://github.com/tesseract-ocr/tesseract)
+
 ## Platform Design Document
 * <a href="https://goo.gl/xBQRc0" target="_blank">Requirement Analysis</a>
 * [Menu Structure and Wireframe](https://goo.gl/OzZ4uj)

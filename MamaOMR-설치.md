@@ -43,7 +43,7 @@ zip파일을 다운로드 받아 압축을 풉니다.
 
 각 항목의 세부 사항은 아래와 같으며 인스톨 페이지에서도 확인 가능 합니다.
 
-각 항목을 선택 후 Check Install 버튼을 클릭하시면 설정 여부를 확인 하실 수 있습니다.
+각 항목을 설정 후 화면 하단의 Check Install 버튼을 클릭하시면 설정 여부를 확인 하실 수 있습니다.
 
 ### Connector File Setup
 * Connector File 생성 - View/_connector/yellow.501.default.php 파일을 yellow.501.php 로 복사합니다.

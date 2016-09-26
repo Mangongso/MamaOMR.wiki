@@ -24,6 +24,9 @@ zip파일을 다운로드 받아 압축을 풉니다. `wget https://github.com/M
 소스 생성이 완료 되었으면 브라우저로 접속하여 설치를 진행 합니다.
 
 ## Step 2 Install
+
+![](https://github.com/Mangongso/Docs/blob/gh-pages/images/install1.png)
+
 소스 생성이 완료 되면 브라우저를 열어 웹서버에 접속 합니다.
 웹서버에 접속하면 인스폴페이지가 표시됩니다.
 우선 인스톨전에 설정파일 및 외부프로그램 등을 체크합니다.
@@ -65,6 +68,9 @@ zip파일을 다운로드 받아 압축을 풉니다. `wget https://github.com/M
 상기 내용을 모두 확인하여 모두 Pass 상태이면 하단의 Check Install 버튼이 Install 로 바뀌고 해당 버튼을 클릭하면 설치가 시작됩니다.
 
 ## Step 3 관리자 설정
+
+![](https://github.com/Mangongso/Docs/blob/gh-pages/images/set_admin.png?raw=true)
+
 MamaOMR 은 SNS 기반 로그인을 사용하기 때문에 설치 이후 SNS 로그인을 통해 관리자가 설정 됩니다.
 관리자는 모든 OMR 을 수정 할 수 있습니다.
 

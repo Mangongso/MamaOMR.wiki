@@ -19,7 +19,9 @@ MamaOMR은 학부모들과 학생들이 자기주도적으로 홈스쿨링을 �
 
 ## Demo 사이트
 [http://mamaomr.hanbnc.com](http://mamaomr.hanbnc.com/)
+
 [MamaOMR Deme movie - Mobile](https://youtu.be/8WhAiRH__QA)
+
 [MamaOMR Deme movie - Desktop](https://youtu.be/s6QPzFahH4E)
 
 ## MamaOMR의 주요 기능

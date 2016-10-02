@@ -116,7 +116,7 @@ Controller 은 Model 을 통해 Data 를 정제하여 View 로 전달 합니다.
 
 ## 동작 프로세스
 1. 사용자의 Request
-2. http://www.mamaomr.com/sample.php 접속
+2. www.mamaomr.com/sample.php 접속
 3. sample.php 의 $viewID 확인
 4. header.php 파일 Include 및 Connector 파일(_connector/yellow.501.php) Include
 5. $viewID 에 해당하는 Controller 파일을 ControllerMapping.xml 에서 확인

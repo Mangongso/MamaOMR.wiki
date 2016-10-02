@@ -2,7 +2,9 @@
 ![](https://github.com/Mangongso/Docs/blob/gh-pages/images/3_user_guide_add_omr.png?raw=true)
 
 (!) OMR을 등록하려면 우선 문제집을 등록 하여야하며 문제집은 ISBN 번호를 기준으로 등록됩니다.
+
 (!) 문제집 등록이 완료되면 등록된 문제집 하위에 테스트단위로 OMR을 등록 할 수 있습니다.
+
 (!) 문제집 및 테스트 등록은 로그인상태에서만 가능합니다.
 
 ## Step 1 문제집 등록 하기

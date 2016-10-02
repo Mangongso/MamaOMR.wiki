@@ -20,7 +20,8 @@ MamaOMR은 학부모들과 학생들이 자기주도적으로 홈스쿨링을 �
 ## Demo 사이트
 [http://mamaomr.hanbnc.com](http://mamaomr.hanbnc.com/)
 
-[MamaOMR Deme movie - Mobile](https://youtu.be/8WhAiRH__QA)
+## 시연 동영상
+[MamaOMR Demo movie - Mobile](https://youtu.be/8WhAiRH__QA)
 
 [MamaOMR Deme movie - Desktop](https://youtu.be/s6QPzFahH4E)
 
@@ -37,7 +38,9 @@ MamaOMR은 학부모들과 학생들이 자기주도적으로 홈스쿨링을 �
 ## 설치 요구사항
 * **Platform** : Linux, PHP5.4+(with GD v2.1.1+,xmllib v2.9.3+), MySQL5+
 * **API** : Naver(Kakao,Facebook) Auth API Key,Daum Book Search API Key
-* **External Library(Apps)**: [OpenOMR](https://github.com/henricavalcante/openomr), [tesseract-ocr-for-php](https://github.com/Mangongso/tesseract-ocr-for-php), [Tesseract](https://github.com/tesseract-ocr/tesseract)
+* **External Library(Apps)**: [OpenOMR - GNU2](https://github.com/henricavalcante/openomr), [tesseract ocr for php - Apache License V2](https://github.com/Mangongso/tesseract-ocr-for-php), [Tesseract - Apache License V2](https://github.com/tesseract-ocr/tesseract)
+* **UI Library** : [UIkit 2.26.1 - MIT Lecense](http://getuikit.com), [Bootstrap v3.3.2 - MIT Lecense](http://getbootstrap.com), [Pure v0.6.0 - MIT Lecense](http://purecss.io/)
+* **Javascript Library** : [jQuery v1.12.4 - MIT Lecense](http://www.jquery.org)
 
 ## 분석 및 설계문서
 * <a href="https://goo.gl/xBQRc0" target="_blank">요구사항 분석서 보기</a>

@@ -42,6 +42,8 @@ zip파일을 다운로드 받아 압축을 풉니다.
 * Config File Setup - 설정파일의 생성 여부 및 설정 확인
 * Dependency Check - 외부 라이브러리의 버전 및 의존성 확인
 
+Connector 파일과 Config 파일은 Apache wweb server의 conf 파일이나 wordpress 또는 drupal 의 설정 파일과 같이 설정 부분을 분리하여 설정 파일과 구동 파일을 분리하여 구조화 하였습니다.
+
 모든 항목이 pass 상태이어야 다음 단계로 진행이 가능합니다.
 
 각 항목의 세부 사항은 아래와 같으며 인스톨 페이지에서도 확인 가능 합니다.

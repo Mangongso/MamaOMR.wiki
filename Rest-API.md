@@ -83,7 +83,7 @@ API Key는 Controller/_Config/MamaOMR.conf.php 파일에서 다음과 같이 설
         </book_info>
     </omr>
 
-## 정답 확인 API
+## 정답 확인 API - 제공 예정
 ### API URL
 **http(s)://www.yourdomain.com/MAMA_OMR_ROOT/api/set-answer.php**
 ### Parameters(Post)

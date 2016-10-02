@@ -67,7 +67,7 @@ SNS 계정으로 로그인 후 사용하시면 됩니다.
 * [통합테스트 결과서](https://docs.google.com/spreadsheets/d/1tOyRe4xm3EYxLCktkxlwGlK-zBbk0hzO8ohoO4vh0OE/edit#gid=292313985)
 
 ## 관련문서
-* [MamaOMR 캐릭터](MamaOMR-캐릭터)
+* [MamaOMR 캐릭터와 브렌드](MamaOMR-캐릭터와-브랜드)
 * [사용자 메뉴얼](사용자-메뉴얼)
 * [개발가이드](개발가이드)
 * <a href="http://mamaomr.hanbnc.com/docs/api" target="_blank">Application API</a>

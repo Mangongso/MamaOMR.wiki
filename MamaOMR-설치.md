@@ -1,4 +1,7 @@
-MamaOMR 을 설치하기 위해서는 리눅스 기반의 웹서버와 DB서버(MySQL v5+)가 필요 합니다.
+## Quick Guide
+![](https://github.com/Mangongso/Docs/blob/gh-pages/images/2_user_guide_install.png?raw=true)
+
+(!) MamaOMR 을 설치하기 위해서는 리눅스 기반의 웹서버와 DB서버(MySQL v5+)가 필요 합니다.
 
 ## Step 1 소스 다운로드 및 서버에 업로드 
 https://github.com/Mangongso/MamaOMR 에 접속하여 Branch를 클릭하여 Tag를 선택하고 원하는 버전을 선택합니다.

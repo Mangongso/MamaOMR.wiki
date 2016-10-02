@@ -47,7 +47,7 @@ SNS 계정으로 로그인 후 사용하시면 됩니다.
 ### External Library 세부사항
 * **OpenOMR** : OMR 판독
 * **tesseract ocr for php** : Tesseract OCR PHP 라이브러리
-* **Tesseract ** : 오답문제 텍스트 추출 OCR(ocr.space 의 REST API 와 듀얼로 사용)
+* **Tesseract** : 오답문제 텍스트 추출 OCR(ocr.space 의 REST API 와 듀얼로 사용)
 
 ## 분석 및 설계문서
 * <a href="https://goo.gl/xBQRc0" target="_blank">요구사항 분석서 보기</a>

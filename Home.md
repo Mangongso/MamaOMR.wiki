@@ -23,12 +23,28 @@ MamaOMR은 학부모들과 학생들이 자기주도적으로 홈스쿨링을 �
 
 SNS 계정으로 로그인 후 사용하시면 됩니다.
 
-## 시연 동영상
-[1분만에 MamaOMR 알아보기(00:01:18)](https://youtu.be/lFkpcSV7C0w)
+## 소개 및 시연 동영상
+[1분만에 MamaOMR 알아보기](https://youtu.be/lFkpcSV7C0w)
 
-[MamaOMR Demo movie - Mobile](https://youtu.be/8WhAiRH__QA)
+[MamaOMR 설치하기](https://youtu.be/s6QPzFahH4E?t=5s) - [[설치 준비 문서](https://github.com/Mangongso/MamaOMR/wiki/MamaOMR-%EC%84%A4%EC%B9%98) | [설치하기 문서](https://github.com/Mangongso/MamaOMR/wiki/MamaOMR-%EC%84%A4%EC%B9%98)]
 
-[MamaOMR Deme movie - Desktop](https://youtu.be/s6QPzFahH4E)
+[MamaOMR Demo movie(Full) - Mobile](https://youtu.be/8WhAiRH__QA)
+
+* [Mobile | OMR 등록 및 수정하기](https://youtu.be/8WhAiRH__QA?t=8s)
+* [Mobile | 스마트OMR로 테스트 참여 하기](https://youtu.be/8WhAiRH__QA?t=2m17s)
+* [Mobile | 오프라인 OMR로 테스트 참여 하기](https://youtu.be/8WhAiRH__QA?t=3m13s)
+* [Mobile | 오답노트 만들기 및 오답 다시풀기](https://youtu.be/8WhAiRH__QA?t=4m24s)
+* [Mobile | 학습매니저 등록 요청하기](https://youtu.be/8WhAiRH__QA?t=6m10s)
+* [Mobile | 학습메니저 등록 요청 수락하기](https://youtu.be/8WhAiRH__QA?t=6m35s)
+
+[MamaOMR Deme movie(Full) - Desktop](https://youtu.be/s6QPzFahH4E)
+* [Desktop | MamaOMR 설치하기](https://youtu.be/s6QPzFahH4E?t=5s)
+* [Desktop | OMR 등록 및 수정하기](https://youtu.be/s6QPzFahH4E?t=4m18s)
+* [Desktop | 스마트OMR로 테스트 참여 하기](https://youtu.be/s6QPzFahH4E?t=6m28s)
+* [Desktop | 오프라인 OMR로 테스트 참여 하기](https://youtu.be/s6QPzFahH4E?t=7m31s)
+* [Desktop | 오답노트 만들기 및 오답 다시풀기](https://youtu.be/s6QPzFahH4E?t=8m5s)
+* [Desktop | 학습매니저 등록 요청하기](https://youtu.be/s6QPzFahH4E?t=8m45s)
+* [Desktop | 학습메니저 등록 요청 수락하기](https://youtu.be/s6QPzFahH4E?t=9m)
 
 ## MamaOMR의 주요 기능
 * ISBN 코드를 활용한 문제집 등록과 관리

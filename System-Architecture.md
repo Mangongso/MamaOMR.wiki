@@ -8,6 +8,7 @@ MamaOMR의 System Architecture 상기 그림과 같이 FrontEnd, BackEnd, Extern
 * Bootstrap - <a href="http://getbootstrap.com/" target="_blank">http://getbootstrap.com</a>
 * JQuery - <a herf="http://jquery.com/" target="_blank">http://jquery.com</a>
 * Valums Ajax File Uploader - <a href="/Mangongso/MamaOMR/tree/ziman/View/smart_omr/ext_lib/valums-ajax-upload" target="_blank">See ReadME</a>
+
 ### MarkUp Language
 * HTML5
 * PHP5+

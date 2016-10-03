@@ -73,3 +73,7 @@ SNS 계정으로 로그인 후 사용하시면 됩니다.
 * [개발가이드](개발가이드)
 * <a href="http://mamaomr.hanbnc.com/docs/api" target="_blank">Application API</a>
 * [REST API](Rest-API)
+
+## Copyright and license
+
+Code and documentation copyright 2016 the Mangongso Team. Code released under the MIT license. Docs released under Creative Commons.

@@ -18,6 +18,12 @@ MamaOMR은 학부모들과 학생들이 자기주도적으로 홈스쿨링을 �
  
 <u><b>셋째</b>, 오답문제 반복 풀이로 개인의 취약점을 효과적으로 극복할 수 있습니다.</u>  학생 개인의 오답문제를 손쉽게 저장 및 분류하여 테스트별로 오답문제집이 만들어집니다. 이 오답문제집은 스마트폰이나 PC로 언제든지 접근하여 풀이할 수 있습니다. 향후 다른 학생들의 오답문제를 집합적으로 분석하여 분류함으로써 학생 개인이 미래에 틀릴 가능성이 높은 문제를 추천 받을 수 있는 기능을 제공 할 예정입니다.    
 
+## Quick Guide
+
+<p align="center">
+<img src="https://github.com/Mangongso/Docs/blob/gh-pages/images/mamaOMR_img_intro.png?raw=true" align="center"/>
+</p>
+
 ## Demo 사이트
 [http://mamaomr.hanbnc.com](http://mamaomr.hanbnc.com/)
 

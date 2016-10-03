@@ -3,6 +3,7 @@
 <p align="center">
 <img src="https://github.com/Mangongso/MamaOMR/blob/ziman/Docs/Images/mamaomr.png?raw=true" align="center"/>
 </p>
+
 MamaOMR은 학부모들과 학생들이 자기주도적으로 홈스쿨링을 할 수 있도록 돕는 학습용 어플리케이션입니다.<br><br>
 사용자는 시중에 발간된 어떤 문제집에도 적용할 수 있는 스마트 OMR을 만들어 온오프라인에서 활용할 수 있고, 스마트OMR을 통해서 문제 풀이 결과를 손쉽게 온라인 데이터화 할 수 있습니다. 
 <br>데이터화된 학습 결과를 온라인에서 기록, 비교, 분석함으로써 학생 개인의 학습 이해도와 취약점을 통계적으로 파악할 수 있습니다. 또한 동일한 문제집을 풀이한 다른 학생들과 데이터를 비교해 봄으로써 자신의 성적 위치를 객관적으로 확인할 수 있습니다. 
@@ -23,6 +24,8 @@ MamaOMR은 학부모들과 학생들이 자기주도적으로 홈스쿨링을 �
 SNS 계정으로 로그인 후 사용하시면 됩니다.
 
 ## 시연 동영상
+[1분만에 MamaOMR 알아보기(00:01:18)](https://youtu.be/lFkpcSV7C0w)
+
 [MamaOMR Demo movie - Mobile](https://youtu.be/8WhAiRH__QA)
 
 [MamaOMR Deme movie - Desktop](https://youtu.be/s6QPzFahH4E)

@@ -28,7 +28,9 @@ You can get the following main advantages with using MamaOMR, the learning analy
 
 You can test after login with your SNS account
 
-## Demo movie on Youtube
+## MamaOMR movie on Youtube
+
+[One minute introduce](https://youtu.be/lFkpcSV7C0w)
 
 [MamaOMR Demo movie - Mobile](https://youtu.be/8WhAiRH__QA)
 

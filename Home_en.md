@@ -17,6 +17,12 @@ You can get the following main advantages with using MamaOMR, the learning analy
  
 <b>Third, you can overcome your weakness very effectively through smart wrong answer notes and recommended questions by wrong-answered question intelligence.</b> Your wrong answer notes are automatically stored and classified on the basis of analysis tags. And you can access the notes with any digital device at any time. MamaOMR intelligently analyzes and classifies the wrong answers of all the students and recommend you optimized questions which you are most likely to answer wrong in the future.
 
+## Quick Guide
+
+<p align="center">
+<img src="https://github.com/Mangongso/Docs/blob/gh-pages/images/mamaOMR_img_intro_en.png?raw=true?raw=true" align="center"/>
+</p>
+
 ## Demo Site
 [http://mamaomr.hanbnc.com](http://mamaomr.hanbnc.com/)
 

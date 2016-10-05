@@ -30,11 +30,11 @@ You can test after login with your SNS account
 
 ## MamaOMR movie on Youtube
 
-[One minute introduce](https://youtu.be/lFkpcSV7C0w)
+[One-minute introduction](https://youtu.be/lFkpcSV7C0w)
 
-[MamaOMR Demo movie - Mobile](https://youtu.be/8WhAiRH__QA)
+[MamaOMR Demo video - Mobile](https://youtu.be/8WhAiRH__QA)
 
-[MamaOMR Deme movie - Desktop](https://youtu.be/s6QPzFahH4E)
+[MamaOMR Deme video - Desktop](https://youtu.be/s6QPzFahH4E)
 
 ## MamaOMR's main functions
 * Questionnaire book management by ISBN code

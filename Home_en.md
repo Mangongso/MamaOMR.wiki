@@ -45,8 +45,8 @@ You can test after log in with your SNS account.
 * Auto text extraction from mobile captured questions by OCR
 * Parental monitoring feature of learning performance
 * Provisioning REST API for 3rd-party applications
-<br>
-(!) Right answer checking API will be released in the near future.
+<br><br>
+(!)Right-answer-checking API will be released in the near future.
 
 ## Install Dependency
 * **Platform** : Linux, PHP5.4+(with GD v2.1.1+,xmllib v2.9.3+), MySQL5+

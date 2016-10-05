@@ -26,9 +26,9 @@ You can get the following main advantages with using MamaOMR, the learning analy
 ## Demo Site
 [http://mamaomr.hanbnc.com](http://mamaomr.hanbnc.com/)
 
-You can test after login with your SNS account
+You can test after log in with your SNS account.
 
-## MamaOMR movie on Youtube
+## MamaOMR Demo Video on Youtube
 
 [One-minute introduction](https://youtu.be/lFkpcSV7C0w)
 

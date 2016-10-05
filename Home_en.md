@@ -40,11 +40,12 @@ You can test after log in with your SNS account.
 * Questionnaire book management by ISBN code
 * Smart OMR which makes you easily digitalize answering results, analysis tags, right answers
 * Real-time grading and weakness analysis report
-* Auto scanning of captured OMR sheet with smartphones  
+* Auto scanning of captured OMR sheet  
 * Auto classification of wrong answer questions and auto creation of wrong answer notes
 * Auto text extraction from mobile captured questions by OCR
 * Parental monitoring feature of learning performance
 * Provisioning REST API for 3rd-party applications
+(!) Right answer checking API will be released in the near future.
 
 ## Install Dependency
 * **Platform** : Linux, PHP5.4+(with GD v2.1.1+,xmllib v2.9.3+), MySQL5+
